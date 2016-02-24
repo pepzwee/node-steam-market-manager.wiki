@@ -2,7 +2,7 @@
 There are some examples available in the [examples](https://github.com/Netifriik/node-steam-market-manager/tree/master/examples) directory.
 
 # Steam Market Manager
-`TradeOfferManager` is the root object that `node-steam-market-manager` exports. You'll need to instantiate it.
+`SteamMarketManager` is the root object that `node-steam-market-manager` exports. You'll need to instantiate it.
 
 ## Example
 var SteamMarketManager = require('steam-market-manager');
