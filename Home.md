@@ -5,10 +5,10 @@ There are some examples available in the [examples](https://github.com/Netifriik
 `SteamMarketManager` is the root object that `node-steam-market-manager` exports. You'll need to instantiate it.
 
 ## Example
-var SteamMarketManager = require('steam-market-manager');
-var market = new SteamMarketManager({
-    "appID": 730
-});
+`var SteamMarketManager = require('steam-market-manager');`
+`var market = new SteamMarketManager({`
+    `"appID": 730`
+`});`
 
 ## Constructor([options])
 * `options` - Optional. An object containing any or all of the following options:
