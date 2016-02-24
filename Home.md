@@ -12,7 +12,7 @@ var market = new SteamMarketManager({
 
 ## Constructor([options])
 * `options` - Optional. An object containing any or all of the following options:
-* * `appID` - Optional. Will define the default [application id](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) when fetching market prices.
+* *  `appID` - Optional. Will define the default [application id](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) when fetching market prices.
 * * `currency` - Optional. Specifies in which currency the values should be. (1 - USD, 3 - EUR (default))
 * * `keepCurrencySymbols` - Optional. Steam by default returns currency symbols too (ex. 12,99€). This defaults to false and will remove the symbols.
 
