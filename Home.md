@@ -12,9 +12,9 @@ var market = new SteamMarketManager({
 
 ## Constructor([options])
 * `options` - Optional. An object containing any or all of the following options:
-* *  `appID` - Optional. Will define the default [application id](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) when fetching market prices.
-* * `currency` - Optional. Specifies in which currency the values should be. (1 - USD, 3 - EUR (default))
-* * `keepCurrencySymbols` - Optional. Steam by default returns currency symbols too (ex. 12,99€). This defaults to false and will remove the symbols.
+    * `appID` - Optional. Will define the default [application id](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) when fetching market prices.
+    * `currency` - Optional. Specifies in which currency the values should be. (1 - USD, 3 - EUR (default))
+    * `keepCurrencySymbols` - Optional. Steam by default returns currency symbols too (ex. 12,99€). This defaults to false and will remove the symbols.
 
 ## Methods
 ### getItem(options[, callback]) 
@@ -23,5 +23,5 @@ var market = new SteamMarketManager({
 * `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
 * `includeFloat` - Optional. Will default to Constructor's value if not set.
 * `callback` - Required.
-* * `err` - `null` on success.
-* * `item` - Steam JSON response.
+    * `err` - `null` on success.
+    * `item` - Steam JSON response.
