@@ -13,12 +13,15 @@ There are some examples available in the [examples](https://github.com/Netifriik
 ## Constructor([options])
 * `options` - Optional. An object containing any or all of the following options:
     * `appID` - Optional. Will define the default [application id](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) when fetching market prices.
-    * `currency` - Optional. Specifies in which currency the values should be. (1 - USD, 3 - EUR (default))
-    * `keepCurrencySymbols` - Optional. Steam by default returns currency symbols too (ex. 12,99€). This defaults to false and will remove the symbols.
+    * `currency` - Optional. Specifies in which currency the values should be. `(1 - USD, 3 - EUR (default))`
+    * `keepCurrencySymbols` - Optional. Steam by default returns currency symbols too `(ex. 12,99€)`. This defaults to `false` and will remove the symbols.
+    * `enableWebApi` - Optional. Defaults to `false`, if `true` then it will enable the WebApi using Express.
+    * `webApiPort` - Optional. Defaults to `1337`. This is the port the WebApi will be listening on.
+    * `webApiSeperator` - Optional. Defaults to `!N!`. This seperates the items when calling `/items/:names`.
 
 ## Methods
 ### getItem(options[, callback]) 
-* `name` - Required. The `market_hash_name` for the item. (Ex. "StatTrak™ CZ75-Auto | The Fuschia Is Now (Well-Worn)" without quotes)
+* `name` - Required. The `market_hash_name` for the item. `(Ex. "StatTrak™ CZ75-Auto | The Fuschia Is Now (Well-Worn)" without quotes)`
 * `currency` - Optional. Will default to Constructor's value if not set.
 * `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
 * `callback` - Required.
@@ -39,3 +42,17 @@ There are some examples available in the [examples](https://github.com/Netifriik
 * `callback` - Required.
     * `err` - `null` on success.
     * `items` - Backpack.tf response.
+
+## WebApi
+
+### /item/:name
+
+Fetches item's price from Market using `getItem` method. Uses the default constructor values.
+
+### /items/:names
+
+Fetches multiple items prices from Market using `getItems` method. Uses the default constructor values.
+
+### /items/all
+
+Fetches all items and their prices from Backpack.tf using `getAllItems` method. Uses the default constructor values.
