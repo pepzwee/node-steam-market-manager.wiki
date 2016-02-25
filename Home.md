@@ -37,6 +37,9 @@ There are some examples available in the [examples](https://github.com/Netifriik
     * `items` - Steam JSON responses.
 
 ### getAllItems(options[, callback]) 
+
+All returned values are in USD. If you wish to get EUR values etc.. you'll have to figure out that by yourself.
+
 * `format` - Optional. Will default to JSON.
 * `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
 * `callback` - Required.
