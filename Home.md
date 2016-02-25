@@ -18,6 +18,8 @@ There are some examples available in the [examples](https://github.com/Netifriik
     * `enableWebApi` - Optional. Defaults to `false`, if `true` then it will enable the WebApi using Express.
     * `webApiPort` - Optional. Defaults to `1337`. This is the port the WebApi will be listening on.
     * `webApiSeperator` - Optional. Defaults to `!N!`. This seperates the items when calling `/items/:names`.
+    * `cache` - Optional. Defaults to `false`. Sets the time in **seconds** for how long to cache the item. Creates a `cache.json` file with all the items queried.
+        * A good idea would be to set the cache time to 3600 seconds (1 hour) and call `getAllItems()` method.
 
 ## Methods
 ### getItem(options[, callback]) 
