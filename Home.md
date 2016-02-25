@@ -18,10 +18,24 @@ There are some examples available in the [examples](https://github.com/Netifriik
 
 ## Methods
 ### getItem(options[, callback]) 
-* `name` - Required. The market_hash_name for the item. (Ex. "StatTrak™ CZ75-Auto | The Fuschia Is Now (Well-Worn)" without quotes)
+* `name` - Required. The `market_hash_name` for the item. (Ex. "StatTrak™ CZ75-Auto | The Fuschia Is Now (Well-Worn)" without quotes)
 * `currency` - Optional. Will default to Constructor's value if not set.
 * `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
-* `includeFloat` - Optional. Will default to Constructor's value if not set.
 * `callback` - Required.
     * `err` - `null` on success.
     * `item` - Steam JSON response.
+
+### getItems(options[, callback]) 
+* `names` - Required. Object populated with item `market_hash_name`'s
+* `currency` - Optional. Will default to Constructor's value if not set.
+* `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
+* `callback` - Required.
+    * `err` - `null` on success.
+    * `items` - Steam JSON responses.
+
+### getAllItems(options[, callback]) 
+* `format` - Optional. Will default to JSON.
+* `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
+* `callback` - Required.
+    * `err` - `null` on success.
+    * `items` - Backpack.tf response.
