@@ -13,7 +13,7 @@ There are some examples available in the [examples](https://github.com/Netifriik
 ## Constructor([options])
 * `options` - Optional. An object containing any or all of the following options:
     * `appID` - Optional. Will define the default [application id](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) when fetching market prices.
-    * `currency` - Optional. Specifies in which currency the values should be. `(1 - USD, 3 - EUR (default))`
+    * `currency` - Optional. Specifies in which currency the values should be. Defaults to `EUR`, you can see all the available currencies [here](https://github.com/Netifriik/node-steam-market-manager/blob/master/resources/Currencies.js).
     * `keepCurrencySymbols` - Optional. Steam by default returns currency symbols too `(ex. 12,99€)`. This defaults to `false` and will remove the symbols.
     * `enableWebApi` - Optional. Defaults to `false`, if `true` then it will enable the WebApi using Express.
     * `webApiPort` - Optional. Defaults to `1337`. This is the port the WebApi will be listening on.
