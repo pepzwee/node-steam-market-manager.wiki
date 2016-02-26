@@ -52,8 +52,9 @@ All returned values are in USD. If you wish to get EUR values etc.. you'll have 
 
 Gets the user inventory using `node-steamcommunity` and adds the option to append `priceData` to the inventory items.
 
-* `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
+* `steamid` - Required. Steam2 rendered ID, a Steam3 rendered ID or a SteamID64.
 * `contextID` - Required. Context within the app you want to load.
+* `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
 * `tradableOnly` - Optional. Defaults to `false`. Fetches only the items that can be traded.
 * `getWithPrices` - Optional. Defaults to `false`. Adds prices to items.
     * When dealing with large inventories `(20+ items)` I suggest you to use `getAllItems` before fetching with prices. Steam has an API limit for `priceoverview`.
