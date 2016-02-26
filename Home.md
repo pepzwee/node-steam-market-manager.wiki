@@ -22,7 +22,7 @@ There are some examples available in the [examples](https://github.com/Netifriik
         * A good idea would be to set the cache time to 3600 seconds (1 hour) and call `getAllItems()` method.
 
 ## Methods
-### getItem(options[, callback]) 
+### getItem(options, callback) 
 * `name` - Required. The `market_hash_name` for the item. `(Ex. "StatTrak™ CZ75-Auto | The Fuschia Is Now (Well-Worn)" without quotes)`
 * `currency` - Optional. Will default to Constructor's value if not set.
 * `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
@@ -30,7 +30,7 @@ There are some examples available in the [examples](https://github.com/Netifriik
     * `err` - `null` on success.
     * `item` - Steam JSON response.
 
-### getItems(options[, callback]) 
+### getItems(options, callback) 
 * `names` - Required. Object populated with item `market_hash_name`'s
 * `currency` - Optional. Will default to Constructor's value if not set.
 * `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
@@ -38,7 +38,7 @@ There are some examples available in the [examples](https://github.com/Netifriik
     * `err` - `null` on success.
     * `items` - Steam JSON responses.
 
-### getAllItems(options[, callback]) 
+### getAllItems(options, callback) 
 
 All returned values are in USD. If you wish to get EUR values etc.. you'll have to figure out that by yourself.
 
@@ -47,6 +47,19 @@ All returned values are in USD. If you wish to get EUR values etc.. you'll have 
 * `callback` - Required.
     * `err` - `null` on success.
     * `items` - Backpack.tf response.
+
+### getInventory(options, callback)
+
+Gets the user inventory using `node-steamcommunity` and adds the option to append `priceData` to the inventory items.
+
+* `appID` - Optional. Will default to Constructor's value if not set. Required if you did not set the value in Constructor.
+* `contextID` - Required. Context within the app you want to load.
+* `tradableOnly` - Optional. Defaults to `false`. Fetches only the items that can be traded.
+* `getWithPrices` - Optional. Defaults to `false`. Adds prices to items.
+    * When dealing with large inventories `(20+ items)` I suggest you to use `getAllItems` before fetching with prices. Steam has an API limit for `priceoverview`.
+* `callback` - Required.
+    * `err` - `null` on success. Returns an `Error` object according to `node-steamcommunity` Wiki.
+    * `inventory` - An array containing [`CEconItem`](https://github.com/DoctorMcKay/node-steamcommunity/wiki/CEconItem) objects for the user's inventory items
 
 ## WebApi
 
